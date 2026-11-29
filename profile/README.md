@@ -10,7 +10,7 @@
 
 Qualixar builds open-source tools that make AI agents checkable: what an agent remembers, which actions it may take, when it is allowed to say "done", and how you test something that never answers the same way twice. It is an independent research initiative by [Varun Pratap Bhardwaj](https://github.com/varun369). Every flagship ships with source, examples and, where the claim needs one, a paper.
 
-**17** open-source products · **10** arXiv preprints · **530** GitHub stars
+**17** open-source products · **10** arXiv preprints · **538** GitHub stars
 
 <p align="center">
   <a href="https://qualixar.com"><img src="../assets/btn-website.png" height="40" alt="Website"></a> <a href="https://www.youtube.com/@Qualixar-AI?sub_confirmation=1"><img src="../assets/btn-youtube.png" height="40" alt="YouTube"></a> <a href="https://github.com/orgs/qualixar/discussions"><img src="../assets/btn-discussions.png" height="40" alt="Discussions"></a> <a href="https://qualixar.com/research/papers"><img src="../assets/btn-research.png" height="40" alt="Research"></a>
@@ -18,7 +18,7 @@ Qualixar builds open-source tools that make AI agents checkable: what an agent r
 
 ### ⭐ [SuperLocalMemory](https://github.com/qualixar/superlocalmemory): the flagship
 
-Local-first memory for AI agents. Claude Code, Codex, Cursor and other MCP clients keep project context across sessions, and every recall points back to its source. **208k+ downloads** across npm and PyPI. Backed by 4 arXiv preprints.
+Local-first memory for AI agents. Claude Code, Codex, Cursor and other MCP clients keep project context across sessions, and every recall points back to its source. **209k+ downloads** across npm and PyPI. Backed by 4 arXiv preprints.
 
 [![stars](https://img.shields.io/github/stars/qualixar/superlocalmemory?style=for-the-badge&label=stars&color=f5b301&labelColor=2b2b2b)](https://github.com/qualixar/superlocalmemory) [![npm](https://img.shields.io/npm/dt/superlocalmemory?style=for-the-badge&label=npm&color=cb3837&labelColor=2b2b2b)](https://www.npmjs.com/package/superlocalmemory) [![pypi](https://img.shields.io/pepy/dt/superlocalmemory?style=for-the-badge&label=pypi&color=3775a9&labelColor=2b2b2b)](https://pypi.org/project/superlocalmemory/) [![release](https://img.shields.io/github/v/release/qualixar/superlocalmemory?style=for-the-badge&label=release&color=3b82f6&labelColor=2b2b2b)](https://github.com/qualixar/superlocalmemory/releases)
 
@@ -46,12 +46,12 @@ npm install -g superlocalmemory
 | **[touchless-mac](https://github.com/qualixar/touchless-mac)**<br><sub>Interfaces · [Start →](https://qualixar.com/products/touchless-mac)</sub> | Control your Mac with your hand through the built-in camera. Fully local, written in Rust, with a video course. | ![stars](https://img.shields.io/github/stars/qualixar/touchless-mac?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/touchless-mac?style=flat&label=&color=3b82f6&labelColor=2b2b2b)<br><sub>shipped 30 Oct 2026</sub> |
 | **[Craft Studio Setup](https://github.com/qualixar/craft-studio-setup)**<br><sub>Creative tools · [Start →](https://github.com/qualixar/craft-studio-setup)</sub> | One command installs free Office and Adobe alternatives on a Mac and connects them to Claude over MCP. | ![stars](https://img.shields.io/github/stars/qualixar/craft-studio-setup?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/craft-studio-setup?style=flat&label=&color=3b82f6&labelColor=2b2b2b)<br><sub>shipped 22 Oct 2026</sub> |
 | **[ModStage](https://github.com/qualixar/modstage)**<br><sub>Workbench · [Start →](https://qualixar.com/products/modstage)</sub> | Run Codex, Grok, Gemini, Muse and other coding agents side by side inside Claude Code; watch, steer and approve each step. | ![stars](https://img.shields.io/github/stars/qualixar/modstage?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/modstage?style=flat&label=&color=3b82f6&labelColor=2b2b2b)<br><sub>shipped 16 Oct 2026</sub> |
-| **[SuperLocalMemory plugin](https://github.com/qualixar/superlocalmemory-plugin)**<br><sub>Memory · [Start →](https://github.com/qualixar/superlocalmemory-plugin)</sub> | SuperLocalMemory as a Claude Code plugin: memory, skills and hooks in one install. | ![stars](https://img.shields.io/github/stars/qualixar/superlocalmemory-plugin?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b)<br><sub>shipped 14 Oct 2026</sub> |
 
 ## Toolkit
 
 | Product | What it does | Proof |
 | --- | --- | --- |
+| **[SuperLocalMemory plugin](https://github.com/qualixar/superlocalmemory-plugin)**<br><sub>Memory · [Start →](https://github.com/qualixar/superlocalmemory-plugin)</sub> | SuperLocalMemory as a Claude Code plugin: memory, skills and hooks in one install. | ![stars](https://img.shields.io/github/stars/qualixar/superlocalmemory-plugin?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) |
 | **[Jev Decision Layer](https://github.com/qualixar/jev-decision-layer)**<br><sub>Decisions · [Start →](https://qualixar.com/products/jev-decision-layer)</sub> | Typed task, tool, skill and review routing for agents, with a receipt for every decision. Advisory, never an authorization. | ![stars](https://img.shields.io/github/stars/qualixar/jev-decision-layer?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/jev-decision-layer?style=flat&label=&color=3b82f6&labelColor=2b2b2b) |
 | **[SLM MCP Hub](https://github.com/qualixar/slm-mcp-hub)**<br><sub>Gateway · [Start →](https://qualixar.com/products/slm-mcp-hub)</sub> | One hub in front of every MCP server and client: three meta-tools, federated discovery, a shared cache. | ![stars](https://img.shields.io/github/stars/qualixar/slm-mcp-hub?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/slm-mcp-hub?style=flat&label=&color=3b82f6&labelColor=2b2b2b) |
 | **[SLM Mesh](https://github.com/qualixar/slm-mesh)**<br><sub>Coordination · [Start →](https://qualixar.com/products/slm-mesh)</sub> | Messages, shared state and file locks between agent sessions, on one machine or across a LAN. | ![stars](https://img.shields.io/github/stars/qualixar/slm-mesh?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/slm-mesh?style=flat&label=&color=3b82f6&labelColor=2b2b2b) |
@@ -83,4 +83,4 @@ arXiv records are preprints, not peer review. Each paper states its assumptions,
 
 Ask setup questions and propose workflows in [Discussions](https://github.com/orgs/qualixar/discussions). Report reproducible bugs in the product's own issue tracker, and follow each repository's security policy for vulnerabilities. See the [community guide](https://github.com/qualixar/.github/blob/main/COMMUNITY.md).
 
-<sub>Tables, counts and downloads refresh automatically every day from [one product list](https://github.com/qualixar/.github/blob/main/data/products.json). Last build: 2026-11-28.</sub>
+<sub>Tables, counts and downloads refresh automatically every day from [one product list](https://github.com/qualixar/.github/blob/main/data/products.json). Last build: 2026-11-29.</sub>

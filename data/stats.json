@@ -1,10 +1,10 @@
 {
-  "built": "2026-11-28",
+  "built": "2026-11-29",
   "downloads": {
-    "npm": 71638,
-    "pypi": 137318
+    "npm": 71773,
+    "pypi": 137396
   },
-  "org_stars": 530,
+  "org_stars": 538,
   "repos": {
     "qualixar/agent-amplifier": {
       "created": "2026-04-21",
@@ -34,13 +34,13 @@
       "created": "2026-11-16",
       "pushed": "2026-11-24",
       "release": "v1.1.0",
-      "stars": 9
+      "stars": 10
     },
     "qualixar/brief2mp4": {
       "created": "2026-11-14",
       "pushed": "2026-11-24",
       "release": "v0.8.0",
-      "stars": 74
+      "stars": 81
     },
     "qualixar/claude-bot-bridge": {
       "created": "2026-11-20",
