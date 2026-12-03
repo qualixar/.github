@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-02",
+  "built": "2026-12-03",
   "downloads": {
-    "npm": 72254,
+    "npm": 72640,
     "pypi": 138761
   },
   "org_stars": 551,
@@ -27,7 +27,7 @@
     "qualixar/antigravity-studio": {
       "created": "2026-12-02",
       "pushed": "2026-12-02",
-      "release": "v0.1.0",
+      "release": "v0.2.3",
       "stars": 1
     },
     "qualixar/bounded-loops": {
