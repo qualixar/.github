@@ -1,10 +1,10 @@
 {
-  "built": "2026-12-04",
+  "built": "2026-12-05",
   "downloads": {
-    "npm": 72739,
-    "pypi": 138907
+    "npm": 73822,
+    "pypi": 139559
   },
-  "org_stars": 555,
+  "org_stars": 562,
   "repos": {
     "qualixar/agent-amplifier": {
       "created": "2026-04-21",
@@ -26,9 +26,9 @@
     },
     "qualixar/antigravity-studio": {
       "created": "2026-12-02",
-      "pushed": "2026-12-03",
-      "release": "v0.3.1",
-      "stars": 1
+      "pushed": "2026-12-04",
+      "release": "v0.3.3",
+      "stars": 3
     },
     "qualixar/bounded-loops": {
       "created": "2026-07-06",
@@ -40,13 +40,13 @@
       "created": "2026-11-16",
       "pushed": "2026-11-24",
       "release": "v1.1.0",
-      "stars": 10
+      "stars": 11
     },
     "qualixar/brief2mp4": {
       "created": "2026-11-14",
       "pushed": "2026-11-24",
       "release": "v0.8.0",
-      "stars": 96
+      "stars": 100
     },
     "qualixar/claude-bot-bridge": {
       "created": "2026-11-20",
