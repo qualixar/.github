@@ -45,13 +45,13 @@ class Counts(unittest.TestCase):
 
 class Tiers(unittest.TestCase):
     def test_recent_non_flagship_goes_to_new_and_ages_out(self):
-        s = stats({"qualixar/modstage": "2026-11-01"})
+        s = stats({"qualixar/slm-mesh": "2026-11-01"})
         _, new, core = build.split_tiers(REG, s, TODAY)
-        self.assertIn("modstage", [p["slug"] for p in new])
+        self.assertIn("slm-mesh", [p["slug"] for p in new])
         later = TODAY + dt.timedelta(days=60)
         _, new_later, core_later = build.split_tiers(REG, s, later)
-        self.assertNotIn("modstage", [p["slug"] for p in new_later])
-        self.assertIn("modstage", [p["slug"] for p in core_later])
+        self.assertNotIn("slm-mesh", [p["slug"] for p in new_later])
+        self.assertIn("slm-mesh", [p["slug"] for p in core_later])
 
     def test_flagship_never_moves_to_new(self):
         s = stats({"qualixar/superlocalmemory": "2026-11-20"})
