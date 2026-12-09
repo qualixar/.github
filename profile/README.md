@@ -10,7 +10,7 @@
 
 Qualixar builds open-source tools that make AI agents checkable: what an agent remembers, which actions it may take, when it is allowed to say "done", and how you test something that never answers the same way twice. It is an independent research initiative by [Varun Pratap Bhardwaj](https://github.com/varun369). Every flagship ships with source, examples and, where the claim needs one, a paper.
 
-**18** open-source products · **10** arXiv preprints · **578** GitHub stars
+**19** open-source products · **10** arXiv preprints · **579** GitHub stars
 
 <p align="center">
   <a href="https://qualixar.com"><img src="../assets/btn-website.png" height="40" alt="Website"></a> <a href="https://www.youtube.com/@Qualixar-AI?sub_confirmation=1"><img src="../assets/btn-youtube.png" height="40" alt="YouTube"></a> <a href="https://github.com/orgs/qualixar/discussions"><img src="../assets/btn-discussions.png" height="40" alt="Discussions"></a> <a href="https://qualixar.com/research/papers"><img src="../assets/btn-research.png" height="40" alt="Research"></a>
@@ -43,6 +43,7 @@ npm install -g superlocalmemory
 
 | Product | What it does | Proof |
 | --- | --- | --- |
+| **[Qualixar Browse](https://github.com/qualixar/qualixar-browse)**<br><sub>Browsing · [Start →](https://github.com/qualixar/qualixar-browse#install-in-one-command)</sub> | The $0 five-lane headless browser and Google Ultra research orchestrator for Antigravity, Claude Code, Codex, and Cursor: HTTP, Lightpanda 1.0, NotebookLM, async Gemini Ultra, and isolated Chrome/Patchright — fail-closed on CAPTCHAs and 2FA. | ![stars](https://img.shields.io/github/stars/qualixar/qualixar-browse?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/qualixar-browse?style=flat&label=&color=3b82f6&labelColor=2b2b2b)<br><sub>shipped 9 Dec 2026</sub> |
 | **[Antigravity Studio](https://github.com/qualixar/antigravity-studio)**<br><sub>AI studio · [Start →](https://qualixar.com/products/antigravity-studio)</sub> | Turn one story brief in Google Antigravity into brand photos, website, cast-locked video, 3D store, soundtrack, and 4K ad across 7 Google AI tools — with Director Mode and 6 fail-closed gates ([film](https://youtu.be/DeZQVBWT-8I)). | ![stars](https://img.shields.io/github/stars/qualixar/antigravity-studio?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/antigravity-studio?style=flat&label=&color=3b82f6&labelColor=2b2b2b)<br><sub>shipped 2 Dec 2026</sub> |
 | **[Claude Bot Bridge](https://github.com/qualixar/claude-bot-bridge)**<br><sub>Bots · [Start →](https://qualixar.com/products/claude-bot-bridge)</sub> | Claude Code hands tasks to Meta's Muse: a quick chat on your Mac, or a job on a task board you host. | ![stars](https://img.shields.io/github/stars/qualixar/claude-bot-bridge?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/claude-bot-bridge?style=flat&label=&color=3b82f6&labelColor=2b2b2b)<br><sub>shipped 20 Nov 2026</sub> |
 | **[touchless-mac](https://github.com/qualixar/touchless-mac)**<br><sub>Interfaces · [Start →](https://qualixar.com/products/touchless-mac)</sub> | Control your Mac with your hand through the built-in camera. Fully local, written in Rust, with a video course. | ![stars](https://img.shields.io/github/stars/qualixar/touchless-mac?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/touchless-mac?style=flat&label=&color=3b82f6&labelColor=2b2b2b)<br><sub>shipped 30 Oct 2026</sub> |
@@ -84,4 +85,4 @@ arXiv records are preprints, not peer review. Each paper states its assumptions,
 
 Ask setup questions and propose workflows in [Discussions](https://github.com/orgs/qualixar/discussions). Report reproducible bugs in the product's own issue tracker, and follow each repository's security policy for vulnerabilities. See the [community guide](https://github.com/qualixar/.github/blob/main/COMMUNITY.md).
 
-<sub>Tables, counts and downloads refresh automatically every day from [one product list](https://github.com/qualixar/.github/blob/main/data/products.json). Last build: 2026-12-09.</sub>
+<sub>Tables, counts and downloads refresh automatically every day from [one product list](https://github.com/qualixar/.github/blob/main/data/products.json). Last build: 2026-12-10.</sub>
