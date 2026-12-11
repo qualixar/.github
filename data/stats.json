@@ -1,10 +1,10 @@
 {
-  "built": "2026-12-10",
+  "built": "2026-12-11",
   "downloads": {
-    "npm": 76349,
-    "pypi": 141753
+    "npm": 76608,
+    "pypi": 142901
   },
-  "org_stars": 586,
+  "org_stars": 587,
   "repos": {
     "qualixar/agent-amplifier": {
       "created": "2026-04-21",
@@ -40,7 +40,7 @@
       "created": "2026-11-16",
       "pushed": "2026-11-24",
       "release": "v1.1.0",
-      "stars": 11
+      "stars": 12
     },
     "qualixar/brief2mp4": {
       "created": "2026-11-14",
@@ -68,9 +68,9 @@
     },
     "qualixar/modstage": {
       "created": "2026-10-16",
-      "pushed": "2026-12-09",
-      "release": "v0.1.0",
-      "stars": 8
+      "pushed": "2026-12-11",
+      "release": "v0.1.1",
+      "stars": 9
     },
     "qualixar/qualixar-browse": {
       "created": "2026-12-09",
@@ -106,7 +106,7 @@
       "created": "2026-02-05",
       "pushed": "2026-12-10",
       "release": "v4.2.36",
-      "stars": 299
+      "stars": 298
     },
     "qualixar/superlocalmemory-plugin": {
       "created": "2026-10-14",
