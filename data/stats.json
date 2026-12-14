@@ -1,10 +1,10 @@
 {
-  "built": "2026-12-13",
+  "built": "2026-12-14",
   "downloads": {
-    "npm": 77444,
-    "pypi": 144971
+    "npm": 77994,
+    "pypi": 146370
   },
-  "org_stars": 594,
+  "org_stars": 596,
   "repos": {
     "qualixar/agent-amplifier": {
       "created": "2026-04-21",
@@ -46,7 +46,7 @@
       "created": "2026-11-14",
       "pushed": "2026-12-12",
       "release": "v0.8.1",
-      "stars": 121
+      "stars": 123
     },
     "qualixar/claude-bot-bridge": {
       "created": "2026-11-20",
@@ -104,8 +104,8 @@
     },
     "qualixar/superlocalmemory": {
       "created": "2026-02-05",
-      "pushed": "2026-12-13",
-      "release": "v4.2.37",
+      "pushed": "2026-12-14",
+      "release": "v4.2.38",
       "stars": 298
     },
     "qualixar/superlocalmemory-plugin": {
