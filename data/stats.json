@@ -1,10 +1,10 @@
 {
-  "built": "2026-12-16",
+  "built": "2026-12-17",
   "downloads": {
     "npm": 79724,
-    "pypi": 148355
+    "pypi": 149925
   },
-  "org_stars": 598,
+  "org_stars": 601,
   "repos": {
     "qualixar/agent-amplifier": {
       "created": "2026-04-21",
@@ -40,13 +40,13 @@
       "created": "2026-11-16",
       "pushed": "2026-11-24",
       "release": "v1.1.0",
-      "stars": 12
+      "stars": 13
     },
     "qualixar/brief2mp4": {
       "created": "2026-11-14",
       "pushed": "2026-12-12",
       "release": "v0.8.1",
-      "stars": 124
+      "stars": 127
     },
     "qualixar/claude-bot-bridge": {
       "created": "2026-11-20",
@@ -68,8 +68,8 @@
     },
     "qualixar/modstage": {
       "created": "2026-10-16",
-      "pushed": "2026-12-15",
-      "release": "v0.1.2",
+      "pushed": "2026-12-17",
+      "release": "v0.1.3",
       "stars": 9
     },
     "qualixar/qualixar-browse": {
@@ -86,8 +86,8 @@
     },
     "qualixar/skillfortify": {
       "created": "2026-02-26",
-      "pushed": "2026-10-02",
-      "release": "v0.6.0",
+      "pushed": "2026-12-16",
+      "release": "v0.6.1",
       "stars": 43
     },
     "qualixar/slm-mcp-hub": {
@@ -105,8 +105,8 @@
     "qualixar/superlocalmemory": {
       "created": "2026-02-05",
       "pushed": "2026-12-16",
-      "release": "v4.2.39",
-      "stars": 299
+      "release": "v4.2.40",
+      "stars": 298
     },
     "qualixar/superlocalmemory-plugin": {
       "created": "2026-10-14",
