@@ -1,10 +1,10 @@
 {
-  "built": "2026-12-17",
+  "built": "2026-12-18",
   "downloads": {
-    "npm": 79724,
-    "pypi": 149925
+    "npm": 80314,
+    "pypi": 150924
   },
-  "org_stars": 601,
+  "org_stars": 605,
   "repos": {
     "qualixar/agent-amplifier": {
       "created": "2026-04-21",
@@ -22,7 +22,7 @@
       "created": "2026-04-07",
       "pushed": "2026-10-02",
       "release": "v0.7.0",
-      "stars": 7
+      "stars": 8
     },
     "qualixar/antigravity-studio": {
       "created": "2026-12-02",
@@ -46,7 +46,7 @@
       "created": "2026-11-14",
       "pushed": "2026-12-12",
       "release": "v0.8.1",
-      "stars": 127
+      "stars": 129
     },
     "qualixar/claude-bot-bridge": {
       "created": "2026-11-20",
@@ -62,8 +62,8 @@
     },
     "qualixar/jev-decision-layer": {
       "created": "2026-09-25",
-      "pushed": "2026-10-02",
-      "release": "v1.0.15",
+      "pushed": "2026-12-17",
+      "release": "v2.0.2",
       "stars": 7
     },
     "qualixar/modstage": {
@@ -104,13 +104,13 @@
     },
     "qualixar/superlocalmemory": {
       "created": "2026-02-05",
-      "pushed": "2026-12-16",
-      "release": "v4.2.40",
-      "stars": 298
+      "pushed": "2026-12-17",
+      "release": "v4.2.41",
+      "stars": 299
     },
     "qualixar/superlocalmemory-plugin": {
       "created": "2026-10-14",
-      "pushed": "2026-12-16",
+      "pushed": "2026-12-17",
       "release": null,
       "stars": 0
     },
