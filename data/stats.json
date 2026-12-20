@@ -1,10 +1,10 @@
 {
-  "built": "2026-12-19",
+  "built": "2026-12-20",
   "downloads": {
-    "npm": 80782,
-    "pypi": 154086
+    "npm": 82449,
+    "pypi": 154931
   },
-  "org_stars": 607,
+  "org_stars": 610,
   "repos": {
     "qualixar/agent-amplifier": {
       "created": "2026-04-21",
@@ -46,7 +46,7 @@
       "created": "2026-11-14",
       "pushed": "2026-12-12",
       "release": "v0.8.1",
-      "stars": 130
+      "stars": 133
     },
     "qualixar/claude-bot-bridge": {
       "created": "2026-11-20",
