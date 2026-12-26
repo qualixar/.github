@@ -1,10 +1,10 @@
 {
-  "built": "2026-12-25",
+  "built": "2026-12-26",
   "downloads": {
-    "npm": 83809,
-    "pypi": 158542
+    "npm": 84272,
+    "pypi": 158721
   },
-  "org_stars": 627,
+  "org_stars": 629,
   "repos": {
     "qualixar/agent-amplifier": {
       "created": "2026-04-21",
@@ -28,7 +28,7 @@
       "created": "2026-12-02",
       "pushed": "2026-12-12",
       "release": "v0.3.3",
-      "stars": 4
+      "stars": 5
     },
     "qualixar/bounded-loops": {
       "created": "2026-07-06",
@@ -38,14 +38,14 @@
     },
     "qualixar/brief2motion": {
       "created": "2026-11-16",
-      "pushed": "2026-11-24",
-      "release": "v1.1.0",
-      "stars": 14
+      "pushed": "2026-12-25",
+      "release": "v2.0.0",
+      "stars": 15
     },
     "qualixar/brief2mp4": {
       "created": "2026-11-14",
-      "pushed": "2026-12-12",
-      "release": "v0.8.1",
+      "pushed": "2026-12-25",
+      "release": "v0.9.0",
       "stars": 147
     },
     "qualixar/claude-bot-bridge": {
