@@ -4,7 +4,7 @@
     "npm": 85429,
     "pypi": 159528
   },
-  "org_stars": 647,
+  "org_stars": 648,
   "repos": {
     "qualixar/agent-amplifier": {
       "created": "2026-04-21",
@@ -23,6 +23,12 @@
       "pushed": "2026-10-02",
       "release": "v0.7.0",
       "stars": 8
+    },
+    "qualixar/antigravity-model-hub": {
+      "created": "2026-12-29",
+      "pushed": "2026-12-29",
+      "release": "v1.0.0",
+      "stars": 1
     },
     "qualixar/antigravity-studio": {
       "created": "2026-12-02",
