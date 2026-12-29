@@ -1,10 +1,10 @@
 {
-  "built": "2026-12-28",
+  "built": "2026-12-29",
   "downloads": {
-    "npm": 85147,
-    "pypi": 159367
+    "npm": 85429,
+    "pypi": 159528
   },
-  "org_stars": 640,
+  "org_stars": 647,
   "repos": {
     "qualixar/agent-amplifier": {
       "created": "2026-04-21",
@@ -46,7 +46,7 @@
       "created": "2026-11-14",
       "pushed": "2026-12-25",
       "release": "v0.9.0",
-      "stars": 154
+      "stars": 159
     },
     "qualixar/claude-bot-bridge": {
       "created": "2026-11-20",
@@ -62,8 +62,8 @@
     },
     "qualixar/jev-decision-layer": {
       "created": "2026-09-25",
-      "pushed": "2026-12-22",
-      "release": "v2.0.7",
+      "pushed": "2026-12-29",
+      "release": "v2.0.8",
       "stars": 7
     },
     "qualixar/modstage": {
@@ -124,7 +124,7 @@
       "created": "2026-12-25",
       "pushed": "2026-12-25",
       "release": "v1.0.0",
-      "stars": 2
+      "stars": 4
     }
   }
 }
