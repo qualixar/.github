@@ -28,9 +28,9 @@ def stats(created_overrides=None, downloads=None):
 
 class Counts(unittest.TestCase):
     def test_product_count_includes_bundled_products(self):
-        # 20 rows, brief2mp4 row also counts brief2motion
-        self.assertEqual(len(REG["products"]), 20)
-        self.assertEqual(build.product_count(REG), 21)
+        # 21 rows, brief2mp4 row also counts brief2motion
+        self.assertEqual(len(REG["products"]), 21)
+        self.assertEqual(build.product_count(REG), 22)
 
     def test_ten_papers_each_mapped_to_a_registry_product(self):
         slugs = {p["slug"] for p in REG["products"]}
@@ -63,12 +63,12 @@ class Tiers(unittest.TestCase):
 class Render(unittest.TestCase):
     def test_org_readme_has_live_badges_hero_and_counts(self):
         out = build.render_org(REG, stats(), TODAY)
-        self.assertIn("**21** open-source products", out)
+        self.assertIn("**22** open-source products", out)
         self.assertIn("**10** arXiv preprints", out)
         self.assertIn("**201k+ downloads**", out)
         self.assertIn("img.shields.io/npm/dt/superlocalmemory", out)
         self.assertIn("img.shields.io/pepy/dt/superlocalmemory", out)
-        self.assertEqual(out.count("img.shields.io/github/stars/qualixar/"), 1 + 20 + 1)  # hero + rows + brief2motion in the bundle row
+        self.assertEqual(out.count("img.shields.io/github/stars/qualixar/"), 1 + 21 + 1)  # hero + rows + brief2motion in the bundle row
         self.assertNotIn("Choose a starting point", out)
 
     def test_missing_downloads_drop_the_number_not_show_zero(self):
@@ -80,7 +80,7 @@ class Render(unittest.TestCase):
         out = build.render_personal(REG, stats(), TODAY)
         self.assertIn("16 years in IT", out)
         self.assertIn("5× Global Technology Innovation Award winner (2021–2025)", out)
-        self.assertIn("All 21 products", out)
+        self.assertIn("All 22 products", out)
 
     def test_no_release_means_no_release_badge(self):
         s = stats()
@@ -89,13 +89,22 @@ class Render(unittest.TestCase):
         self.assertNotIn("v/release", row)
 
 
+class Shipped(unittest.TestCase):
+    def test_registry_shipped_date_beats_repo_creation_date(self):
+        s = stats()
+        row = {"slug": "x", "name": "X", "repo": "qualixar/x", "area": "A", "line": "L", "start": "https://e.test"}
+        s["repos"]["qualixar/x"] = {"stars": 1, "created": "2027-01-01", "release": None}
+        self.assertIn("shipped 1 Jan 2027", build._row(REG, s, row, shipped=True))
+        self.assertIn("shipped 2 Jan 2027", build._row(REG, s, {**row, "shipped": "2027-01-02"}, shipped=True))
+
+
 class HeroSvg(unittest.TestCase):
     def test_counts_in_hero_image_follow_registry(self):
         with tempfile.TemporaryDirectory() as d:
             svg = Path(d) / "hero.svg"
             svg.write_text("<text>10 CORE PRODUCTS   •   10 PUBLIC ARXIV PREPRINTS</text>")
             self.assertTrue(build.patch_hero_svg(REG, svg))
-            self.assertIn(">21 CORE PRODUCTS   •   10 PUBLIC ARXIV PREPRINTS<", svg.read_text())
+            self.assertIn(">22 CORE PRODUCTS   •   10 PUBLIC ARXIV PREPRINTS<", svg.read_text())
             self.assertFalse(build.patch_hero_svg(REG, svg))  # idempotent
 
 

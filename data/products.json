@@ -1,6 +1,6 @@
 {
   "youtube": {"name": "Qualixar AI", "url": "https://www.youtube.com/@Qualixar-AI"},
-  "_readme": "Single source for github.com/qualixar and github.com/varun369 profile READMEs. Edit this file; scripts/build_readmes.py renders both. Stars, releases, download counts and dates are fetched live at build time. 'tier' is flagship or core; products created within new_window_days that are not flagship show under 'New'. A row with 'includes' counts those products too.",
+  "_readme": "Single source for github.com/qualixar and github.com/varun369 profile READMEs. Edit this file; scripts/build_readmes.py renders both. Stars, releases, download counts and dates are fetched live at build time. 'tier' is flagship or core; products created within new_window_days that are not flagship show under 'New'. A row with 'includes' counts those products too. 'shipped' (optional, YYYY-MM-DD) is the release date to print when it differs from the repo's creation date.",
   "new_window_days": 45,
   "hero": {
     "slug": "superlocalmemory",
@@ -36,6 +36,9 @@
     {"slug": "agentassay", "name": "AgentAssay", "repo": "qualixar/agentassay", "tier": "flagship", "area": "Testing",
      "line": "Regression testing for non-deterministic agents: statistical verdicts over repeated runs, on a fraction of the tokens.",
      "start": "https://qualixar.com/products/agentassay"},
+    {"slug": "reel-factory", "name": "Qualixar Reel Factory", "repo": "qualixar/reel-factory", "tier": "core", "area": "Video editor", "shipped": "2027-01-02",
+     "line": "The live video editor your AI agents drive. Drop in a clip of yourself talking, write one message, and Claude Code, Codex or Antigravity edit it on one timeline while you watch. Paste one prompt to set it up. For Macs with Apple silicon; your agent's own plan still applies.",
+     "start": "https://qualixar.com/products/reel-factory"},
     {"slug": "antigravity-model-hub", "name": "Antigravity Model Hub", "repo": "qualixar/antigravity-model-hub", "tier": "core", "area": "Model hub",
      "line": "On-demand loopback Model Hub plugin and MCP App dashboard for Google Antigravity: 0 MB boot RAM, live tool-call filtering across OpenRouter, OmniRoute, and FreeLLMAPI, real 105k–1M context windows, and one-prompt setup.",
      "start": "https://github.com/qualixar/antigravity-model-hub#one-copy-paste-setup-no-terminal-struggle"},

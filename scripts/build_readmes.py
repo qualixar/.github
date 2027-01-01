@@ -179,7 +179,8 @@ def _row(reg: dict, stats: dict, p: dict, shipped: bool = False) -> str:
     if papers:
         proof += f"<br><sub>{papers} paper{'s' if papers > 1 else ''}</sub>"
     if shipped and s.get("created"):
-        when = dt.date.fromisoformat(s["created"]).strftime("%d %b %Y").lstrip("0")
+        # the registry date wins: creation is in UTC and may not be the release day
+        when = dt.date.fromisoformat(p.get("shipped") or s["created"]).strftime("%d %b %Y").lstrip("0")
         proof += f"<br><sub>shipped {when}</sub>"
     repos = [p["repo"], *p.get("includes", [])]
     if len(repos) > 1:
