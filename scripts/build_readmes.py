@@ -272,7 +272,7 @@ def render_org(reg: dict, stats: dict, today: dt.date) -> str:
 
 # Qualixar: AI Reliability Engineering
 
-Qualixar builds open-source tools that make AI agents checkable: what an agent remembers, which actions it may take, when it is allowed to say "done", and how you test something that never answers the same way twice. It is an independent research initiative by [Varun Pratap Bhardwaj](https://github.com/varun369). Every flagship ships with source, examples and, where the claim needs one, a paper.
+Qualixar builds open-source tools that make AI agents checkable: what an agent remembers, which actions it may take, when it is allowed to say "done", and how you test something that never answers the same way twice. Our agentic video, 3D cutaway and media engines run locally across **Rust**, **Blood & Bloodshot MetalRT**, **Blender**, **Three.js WebGL** and **HyperFrames** for Claude Code, Codex, Google Antigravity and Hermes. It is an independent research initiative by [Varun Pratap Bhardwaj](https://github.com/varun369). Every flagship ships with source, examples and, where the claim needs one, a paper.
 
 {_stat_line(reg, stats)}
 
